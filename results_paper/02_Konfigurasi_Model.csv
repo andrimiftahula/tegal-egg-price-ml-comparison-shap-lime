@@ -1,0 +1,9 @@
+Model,Sumber,Konfigurasi
+Naive Lag_1,UTS,Prediksi = harga pada observasi sebelumnya
+Ridge Default,UTS,StandardScaler + Ridge default
+SVR Tuned,UTS,"StandardScaler + SVR(C=100, epsilon=0.1, gamma=0.01)"
+XGBoost Tuned,UTS,n_estimators=100; max_depth=2; learning_rate=0.05; random_state=42
+Ridge Tuned,UTS,"StandardScaler + Ridge(alpha=0.1, solver=sag, tol=0.001, max_iter=10000)"
+Ridge Optuna,UTS,"StandardScaler + Ridge(alpha=0.0020269073, solver=sag, tol=0.0099304461, max_iter=10000)"
+MLP Baseline,Tugas 10,7-32-16-1; Adam; lr=0.001; batch=32; epoch=45
+MLP Regularized,Tugas 10,7-32-16-1; BatchNorm; Dropout=0.20; AdamW; weight_decay=1e-4; epoch=49

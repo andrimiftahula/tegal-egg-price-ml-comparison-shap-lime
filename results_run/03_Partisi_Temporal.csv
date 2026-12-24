@@ -1,0 +1,5 @@
+Tahap,Partisi,Jumlah,Persentase dari 1.180,Tanggal awal,Tanggal akhir,Perlakuan scaler
+Pemilihan epoch MLP (Tugas 10),Train DL (fold 5),787,66.69491525423729,2022-01-06,2025-03-13,Fit pada 787 data train DL
+Pemilihan epoch MLP (Tugas 10),Validation DL (fold 5),157,13.305084745762711,2025-03-14,2025-10-20,Transform menggunakan scaler train DL
+Refit model final,Training final UTS,944,80.0,2022-01-06,2025-10-20,Fit ulang pada seluruh 944 data training
+Evaluasi akhir,Testing terkunci,236,20.0,2025-10-21,2026-09-30,Transform saja; target hanya untuk evaluasi

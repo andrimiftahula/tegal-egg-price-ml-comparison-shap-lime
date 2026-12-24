@@ -1,0 +1,4 @@
+Kasus,Index test (0-based),Tanggal,Aktual,Prediksi_Ridge,Residual,Absolut_Error,Jenis Kesalahan,Lag_1 (Rp/kg),Perubahan dari Lag_1 (Rp/kg)
+Kesalahan terbesar 1,78,2026-02-06,30050.0,28676.255195263246,1373.7448047367543,1373.7448047367543,Underprediction,28700.0,1350.0
+Kesalahan terbesar 2,120,2026-04-07,29000.0,29824.09282362376,-824.0928236237596,824.0928236237596,Overprediction,29950.0,-950.0
+Kesalahan terbesar 3,79,2026-02-09,31050.0,30256.545794028927,793.454205971073,793.454205971073,Underprediction,30050.0,1000.0

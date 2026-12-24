@@ -1,0 +1,4 @@
+Kasus,Index test,Top-3 SHAP,Top-3 LIME,Fitur sama di Top-3,LIME local R2
+Kesalahan terbesar 1,78,"Lag_1, SMA_2, Lag_2","Lag_1, SMA_2, Lag_2","Lag_1, Lag_2, SMA_2",0.9999996632740821
+Kesalahan terbesar 2,120,"Lag_1, SMA_2, Lag_2","Lag_1, SMA_2, Lag_2","Lag_1, Lag_2, SMA_2",0.9999997000878119
+Kesalahan terbesar 3,79,"Lag_1, SMA_2, Lag_2","Lag_1, SMA_2, Lag_2","Lag_1, Lag_2, SMA_2",0.9999996822762557

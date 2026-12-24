@@ -1,0 +1,8 @@
+Fitur,Mean |SHAP| (Rp/kg),Proporsi |SHAP| (%),Arah nilai fitur tinggi
+Lag_1,1975.1874435335367,53.574903727946406,Prediksi cenderung naik
+SMA_2,740.2539148107229,20.078617019391025,Prediksi cenderung naik
+Lag_2,510.4436129188035,13.845251755826949,Prediksi cenderung turun
+SMA_3,289.54927853181806,7.85372283153394,Prediksi cenderung turun
+WeekOfYear,89.98097689711496,2.4406403505610648,Prediksi cenderung naik
+DayOfYear,75.75663288599345,2.054819823256722,Prediksi cenderung turun
+Month,5.605541952300039,0.15204449148389917,Prediksi cenderung turun

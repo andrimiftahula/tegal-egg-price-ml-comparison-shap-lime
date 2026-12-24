@@ -1,0 +1,17 @@
+# Versi tercatat pada metadata_lingkungan.json (Python 3.13.18, Linux, CPU).
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+torch==2.14.1
+shap==0.54.1
+lime==0.2.0.1
+xgboost==3.4.1
+# Build PyTorch asli: 2.14.1+cpu. Pilih wheel CPU sesuai platform.
+# Dependensi berikut digunakan notebook, namun versi spesifiknya tidak tercatat.
+matplotlib
+openpyxl
+joblib
+threadpoolctl
+gdown
+ipython
+notebook
